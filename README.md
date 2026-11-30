@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/Open_to-Summer_2027_SWE_internships-2ea44f?style=for-the-badge" alt="Open to Summer 2027 software engineering internships"/>
 </p>
 
+<p>
+  <b>i love code</b>&nbsp; <img src="https://raw.githubusercontent.com/anirudh763/anirudh763/main/assets/code.svg" height="72" alt="Laptop with code being typed"/> &nbsp;<b>unicorns</b>&nbsp; <img src="https://raw.githubusercontent.com/anirudh763/anirudh763/main/assets/unicorn.svg" height="72" alt="Pixel-art unicorn running"/> &nbsp;<b>and anime</b>&nbsp; <img src="https://raw.githubusercontent.com/anirudh763/anirudh763/main/assets/star.svg" height="72" alt="Spinning throwing star"/>
+</p>
+
 ## 🖐️ About Me
 
 - 🎓 Computer Science senior at the **University of North Texas** (B.S. expected May 2027)
@@ -21,6 +25,7 @@
 - 🛡️ Thesis: ML-based command validation and anomaly detection for MAVLink drone telemetry (ArduPilot, PX4)
 - ☁️ Cloud: serverless AWS infrastructure defined as code in CDK (API Gateway, Lambda, DynamoDB) and tested in LocalStack
 - 🏆 CRA UR2PhD Research Award, 2026–27 STARS AI Scholar, merged open-source contribution to Apple's pkl-swift
+- 🍥 Anime fan: Naruto, Jujutsu Kaisen, Attack on Titan and Chainsaw Man
 - 🌱 Open to **Summer 2027 software engineering internships**
 - 📫 Reach me at anirudhyadav2686@gmail.com
 
@@ -89,16 +94,19 @@ Measured results from my projects. Each row links to the repository that holds t
 
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![axe-core](https://img.shields.io/badge/axe--core-663399?style=for-the-badge) ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![WCAG Accessibility](https://img.shields.io/badge/WCAG_Accessibility-005A9C?style=for-the-badge)
 
+---
+
+> 💬 Always open to conversations about backend, systems and accessibility engineering, and to Summer 2027 internship opportunities.
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=anirudh763&amp;theme=tokyonight&amp;hide_border=false" alt="GitHub streak stats"/>
+</p>
+
 ## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=anirudh763&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false" alt="GitHub stats for anirudh763"/>
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=anirudh763&amp;theme=tokyonight&amp;hide_border=false&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact" alt="Most used languages"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anirudh763&amp;theme=tokyonight&amp;hide_border=false" alt="GitHub streak stats"/>
-</p>
-
-> 💬 Always open to conversations about backend, systems and accessibility engineering, and to Summer 2027 internship opportunities.
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
