@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 124" width="190" height="124" role="img" aria-label="Laptop with code being typed">
+<title>Laptop with code being typed</title>
+<rect width="190" height="124" rx="14" fill="#0d1117"/>
+<rect x="38" y="18" width="114" height="74" rx="6" fill="#30363d"/>
+<rect x="44" y="24" width="102" height="62" rx="3" fill="#161b22"/>
+<rect x="24" y="94" width="142" height="10" rx="5" fill="#484f58"/>
+<rect x="82" y="96" width="26" height="3" rx="1.5" fill="#6e7681"/>
+<g>
+<rect x="50" y="31" height="5" rx="2" fill="#ff7ac8" width="0"><animate attributeName="width" values="0;34;34;34;34;34;0" keyTimes="0;0.15;0.3;0.5;0.7;0.95;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="58" y="41" height="5" rx="2" fill="#4fb6ff" width="0"><animate attributeName="width" values="0;0;62;62;62;62;0" keyTimes="0;0.15;0.3;0.5;0.7;0.95;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="58" y="51" height="5" rx="2" fill="#a36bff" width="0"><animate attributeName="width" values="0;0;0;46;46;46;0" keyTimes="0;0.15;0.3;0.5;0.7;0.95;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="66" y="61" height="5" rx="2" fill="#3fb950" width="0"><animate attributeName="width" values="0;0;0;0;54;54;0" keyTimes="0;0.15;0.3;0.5;0.7;0.95;1" dur="4s" repeatCount="indefinite"/></rect>
+<rect x="50" y="71" height="5" rx="2" fill="#ffd23f" width="0"><animate attributeName="width" values="0;0;0;0;0;22;0" keyTimes="0;0.15;0.3;0.5;0.7;0.95;1" dur="4s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="76" y="70" width="4" height="7" fill="#f6f3ff"><animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="0.8s" repeatCount="indefinite"/></rect>
+</svg>
