@@ -26,7 +26,7 @@
 
 ## 🎯 Engineering Highlights
 
-Measured results from my projects. Every number links to the code and benchmark records behind it.
+Measured results from my projects. Each row links to the repository that holds the code and benchmark records.
 
 | Area | What I built and measured | Where |
 | --- | --- | --- |
