@@ -10,7 +10,7 @@ I’m a computer science senior at the University of North Texas, graduating in 
 
 A FastAPI service that hands out jobs under time-limited leases. A worker that loses its lease to a replacement cannot complete the job with its old token. The queue can run a handler again after worker failure, so external side effects need their own idempotency.
 
-[Claim and completion code](https://github.com/anirudh763/leaseq/blob/fa6d9515f3e803ee6d5f00e32cb3ebd3da9018c5/leaseq/queue.py#L82) · [Stale worker test](https://github.com/anirudh763/leaseq/blob/fa6d9515f3e803ee6d5f00e32cb3ebd3da9018c5/tests/test_api.py#L147) · [Run it with PostgreSQL](https://github.com/anirudh763/leaseq#try-it)
+[Claim code](https://github.com/anirudh763/leaseq/blob/fa6d9515f3e803ee6d5f00e32cb3ebd3da9018c5/leaseq/queue.py#L82) · [Completion guard](https://github.com/anirudh763/leaseq/blob/fa6d9515f3e803ee6d5f00e32cb3ebd3da9018c5/leaseq/queue.py#L139) · [Stale worker test](https://github.com/anirudh763/leaseq/blob/fa6d9515f3e803ee6d5f00e32cb3ebd3da9018c5/tests/test_api.py#L147) · [Run it with PostgreSQL](https://github.com/anirudh763/leaseq#try-it)
 
 ### FlightSeal / HashWing · Verifiable flight logs
 
